@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# !! CRITICAL: Never commit credentials !!
+credentials.json
+*.json.key
+*.pem
+.env
+.env.*
+
+# Lead data (contains private investor info — keep local)
+leads/
+outreach/
+
+# Temp/scratch files
+scratch*.js
+openvc.html
+cryptorank.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Screenshots
+leads/screenshots/
